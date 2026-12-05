@@ -12,7 +12,7 @@
 |---|---|
 | 🎓 **Pendidikan** | Informatika, UIN Sunan Kalijaga (2026) |
 | 💼 **Fokus** | Backend, Server Infra, Game Server, IoT |
-| 🏢 **Organisasi** | HMIT UIN Sunan Kalijaga — INFONIC 2026 |
+| 🏢 **Organisasi** | Student Club HMI UIN Sunan Kalijaga|
 | 🌏 **Lokasi** | Indonesia |
 | 📫 **Kontak** | [GitHub](https://github.com/fairuzembuh) • [LinkedIn](#) |
 
@@ -29,16 +29,12 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 **Backend & Database**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Infrastructure & Tools**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![rclone](https://img.shields.io/badge/rclone-419552?style=for-the-badge&logo=rclone&logoColor=white)
 ![Telegram Bot](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
@@ -82,13 +78,12 @@
 
 ---
 
-### 🎯 Proyek Unggulan
+### 🎯 Proyek
 
 | Project | Deskripsi | Tech |
 |---|---|---|
 | **Islamic Boarding School Payment System** | Sistem pembayaran pesantren digital | PHP, MySQL, JS |
-| **INFONIC 2026** | Repository komunitas HMIT UIN Suka | Multi |
-| **Minecraft Server Automation** | Backup otomatis, monitoring, Telegram bot | Bash, Python, rclone, Docker |
+| **Minecraft Server** | Backup otomatis, monitoring, Integrasi Telegram bot | Python, rclone, Docker |
 | **Bendahara** | Aplikasi keuangan pribadi/organisasi | Go/JS |
 
 ---
